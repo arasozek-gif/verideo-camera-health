@@ -18,6 +18,12 @@ VERIDEO checks the cameras automatically, all day. It finds these problems befor
 
 > **In the field:** Used every day since September 2026 at a large manufacturing site, on 611 cameras from 6 manufacturers.
 
+### Product video
+
+[![VERIDEO product film](docs/tanitim-onizleme.gif)](https://github.com/arasozek-gif/verideo-camera-health/releases/download/tanitim/verideo-tanitim.mp4)
+
+▶ [Watch the film (2:58)](https://github.com/arasozek-gif/verideo-camera-health/releases/download/tanitim/verideo-tanitim.mp4) · [Short cut (1:07)](https://github.com/arasozek-gif/verideo-camera-health/releases/download/tanitim/verideo-tanitim-60sn.mp4)
+
 ![Dashboard](docs/panel.png)
 
 <sub>The screenshots were made with sample data.</sub>

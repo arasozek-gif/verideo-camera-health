@@ -18,6 +18,12 @@ VERIDEO, kameraları gün boyu kendiliğinden kontrol eder. Sorunları olay yaş
 
 > **Sahada:** Eylül 2026'dan bu yana büyük bir üretim tesisinde, 6 farklı markadan 611 kamerada her gün kullanılmaktadır.
 
+### Tanıtım videosu
+
+[![VERIDEO tanıtım filmi](docs/tanitim-onizleme.gif)](https://github.com/arasozek-gif/verideo-camera-health/releases/download/tanitim/verideo-tanitim.mp4)
+
+▶ [Tanıtım filmini izle (2 dk 58 sn)](https://github.com/arasozek-gif/verideo-camera-health/releases/download/tanitim/verideo-tanitim.mp4) · [Kısa kesit (1 dk 7 sn)](https://github.com/arasozek-gif/verideo-camera-health/releases/download/tanitim/verideo-tanitim-60sn.mp4)
+
 ![Panel](docs/panel.png)
 
 <sub>Ekran görüntüleri örnek verilerle hazırlanmıştır.</sub>
