@@ -1,0 +1,33 @@
+# Bu depo yalnız README, lisans metni ve ekran görüntüleri içerir.
+# Kurulum programı depoya değil, GitHub Releases'e yüklenir.
+*.exe
+*.msi
+*.zip
+
+# Gizli ya da yerel dosyalar hiçbir zaman eklenmez.
+local.json
+runtime.json
+kamera.key
+*.key
+*.pem
+gizli-anahtar*
+acik-anahtar.txt
+lisanslar.csv
+Lisanslar/
+*.lic
+*.log
+logs/
+data/
+veri/
+database/
+Yedekler/
+*.dump
+*.backup
+
+# Geliştirici notları özel depoda kalır.
+GELISTIRICI*.md
+
+# Sistem dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store
