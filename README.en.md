@@ -114,7 +114,11 @@ Every image alert is shown with the healthy reference, the moment of the alert a
 
 ## Trial and contact
 
-VERIDEO is a closed-source product; its source code is not in this repository. For a trial version, installation support or custom development for your organisation, please get in touch.
+⬇ **[Download the trial (VERIDEO 1.12.0, Windows, 272 MB)](https://github.com/arasozek-gif/verideo-camera-health/releases/download/v1.12.0/VERIDEO-Kurulum.exe)**
+
+Free for 30 days with every camera after installation. The setup program is not code-signed yet, so Windows SmartScreen may warn on first start: "More info" › "Run anyway".
+
+VERIDEO is a closed-source product; its source code is not in this repository. For licensing, installation support or custom development for your organisation, please get in touch.
 
 - Email: arasozek@gmail.com
 - GitHub: [arasozek-gif](https://github.com/arasozek-gif)

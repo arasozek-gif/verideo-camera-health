@@ -114,7 +114,11 @@ Her görüntü uyarısı; sağlıklı referans, uyarı anı ve son kontrol gör�
 
 ## Deneme ve iletişim
 
-VERIDEO kapalı kaynaklı bir üründür, kaynak kodu bu depoda yer almaz. Deneme sürümü, kurulum desteği ve kuruma özel geliştirme talepleri için iletişime geçebilirsiniz.
+⬇ **[Deneme sürümünü indir (VERIDEO 1.12.0, Windows, 272 MB)](https://github.com/arasozek-gif/verideo-camera-health/releases/download/v1.12.0/VERIDEO-Kurulum.exe)**
+
+Kurulumdan sonra 30 gün boyunca bütün kameralarla ücretsiz çalışır. Kurulum programı henüz kod imzalama sertifikasıyla imzalı olmadığı için Windows SmartScreen ilk açılışta uyarı verebilir: "Ek bilgi" › "Yine de çalıştır".
+
+VERIDEO kapalı kaynaklı bir üründür, kaynak kodu bu depoda yer almaz. Lisans, kurulum desteği ve kuruma özel geliştirme talepleri için iletişime geçebilirsiniz.
 
 - E-posta: arasozek@gmail.com
 - GitHub: [arasozek-gif](https://github.com/arasozek-gif)
