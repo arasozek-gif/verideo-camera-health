@@ -16,7 +16,7 @@ A security camera can show as "online" in the recording system while its view ha
 
 VERIDEO checks the cameras automatically, all day. It finds these problems before an incident does and shows them on one screen, in plain language.
 
-> **In the field:** Used every day since September 2026 at a large manufacturing site, on 611 cameras from 6 manufacturers.
+> **In the field:** Used every day since September 2026 at a large manufacturing site, on hundreds of cameras from different manufacturers.
 
 ### Product video
 
