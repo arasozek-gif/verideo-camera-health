@@ -16,7 +16,7 @@ Bir güvenlik kamerası kayıt sisteminde "bağlı" görünürken görüntüsü 
 
 VERIDEO, kameraları gün boyu kendiliğinden kontrol eder. Sorunları olay yaşanmadan önce bulur ve tek ekranda, sade bir dille gösterir.
 
-> **Sahada:** Eylül 2026'dan bu yana büyük bir üretim tesisinde, 6 farklı markadan 611 kamerada her gün kullanılmaktadır.
+> **Sahada:** Eylül 2026'dan bu yana büyük bir üretim tesisinde, farklı markalardan yüzlerce kamerada her gün kullanılmaktadır.
 
 ### Tanıtım videosu
 
